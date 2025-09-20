@@ -57,7 +57,7 @@ para realizar una copia del repositorio y luego edite y estudie usando vim los d
 Ejecute el comando `vimtutor` accederá a un fichero de texto que contiene el contenido del tutorial y en el
 que puede practicar los comandos de vi.
 
-Tanto [este tutorial](https://web.stanford.edu/class/cs107/resources/vim.html) de una asignatura de la Universidad de Stanford,  
+Tanto [este tutorial](https://web.stanford.edu/class/cs107/resources/vim.html) de una asignatura de la Universidad de Stanford,
 [The Missing Semester of Your CS Education](https://missing.csail.mit.edu/2020/editors/) del MIT o el tutorial en español
 [Aprende Vim](https://victorhck.gitbook.io/aprende-vim/) de Victorhk también son buenos tutoriales de iniciación.
 
